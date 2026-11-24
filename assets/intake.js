@@ -178,7 +178,7 @@
       var ol = el('ol', 'sq'); m.asks.forEach(function (q) { ol.appendChild(el('li', '', q)); });
       block('My questions for ' + SHORT, ol);
     }
-    var br = el('p', 'sum-bring'); br.appendChild(el('b', '', 'Bring: ')); br.appendChild(document.createTextNode('your imaging discs or reports, a list of your medicines with doses, vitamins and supplements, and your insurance card.'));
+    var br = el('p', 'sum-bring'); br.appendChild(el('b', '', 'Bring: ')); br.appendChild(document.createTextNode('your imaging discs or reports, a list of your medications with doses, vitamins and supplements, and your insurance card.'));
     body.appendChild(br);
     body.appendChild(el('p', 'sum-foot', 'Reported by the patient on a website. This is not a medical record.'));
   };
@@ -202,7 +202,7 @@
     sec('History and health', m.hist);
     if (m.goal) { L.push('WHAT I WANT TO DO AGAIN'); L.push('- ' + m.goal); L.push(''); }
     if (m.asks.length) { L.push('MY QUESTIONS FOR ' + SHORT.toUpperCase()); m.asks.forEach(function (q, i) { L.push((i + 1) + '. ' + q); }); L.push(''); }
-    L.push('Bring: imaging discs or reports, medicine list with doses, insurance card.', 'Reported by the patient. Not a medical record.');
+    L.push('Bring: imaging discs or reports, medication list with doses, insurance card.', 'Reported by the patient. Not a medical record.');
     return L.join('\n');
   };
 
