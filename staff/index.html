@@ -37,12 +37,13 @@ a:focus-visible { outline:3px solid var(--teal); outline-offset:3px; }
 .topbar .in { display:flex; align-items:center; justify-content:space-between; gap:12px; min-height:56px; padding-block:6px; }
 .brand { color:#fff; font:700 1rem/1.2 var(--head); letter-spacing:.01em; }
  display:inline-flex; align-items:center; min-height:40px; padding:0 16px; border-radius:999px; background:var(--gold); color:var(--navy); font:800 .9375rem/1 var(--head); letter-spacing:.06em; white-space:nowrap; }
-.tolink { display:inline-flex; align-items:center; min-height:40px; color:#fff; font:700 .9375rem/1.2 var(--head); }
+.topbar a.tolink { display:inline-flex; align-items:center; min-height:40px; color:#fff; font:700 .9375rem/1.2 var(--head); }
 .hero { background:var(--navy); background-image:radial-gradient(120% 160% at 0% 0%, var(--navy-2) 0%, var(--navy) 62%); color:#fff; padding-block:26px 30px; }
 .eyebrow { margin:0 0 8px; font:700 .8125rem/1.3 var(--head); letter-spacing:.15em; text-transform:uppercase; color:var(--mint); }
 h1 { margin:0; font:500 clamp(2rem, 6vw, 3rem)/1.1 var(--head); letter-spacing:-.01em; }
 h1 b { font-weight:800; color:var(--mint); }
 .sub { margin:12px 0 0; max-width:38em; font-size:1.125rem; line-height:1.45; color:#D8E8EA; }
+.vbtn { display:inline-flex; align-items:center; flex-wrap:wrap; gap:8px 10px; min-height:54px; margin-top:18px; padding:10px 22px; border-radius:12px; background:var(--gold); color:var(--navy); font:700 1.125rem/1.2 var(--head); text-decoration:none; } .vbtn svg { width:22px; height:22px; fill:currentColor; flex:none; } .vbtn span { font:600 .9375rem/1.2 var(--body); }
 .notp { display:inline-block; margin:18px 0 0; padding:10px 16px; border-radius:12px; background:rgba(255,255,255,.1); border:1px solid rgba(255,255,255,.22); color:#fff; }
 .notp b { color:var(--gold); } .notp a { color:#fff; font-weight:700; }
 main { display:flex; flex-direction:column; gap:44px; padding-block:30px 20px; }
@@ -93,6 +94,7 @@ footer .btns a { display:inline-flex; align-items:center; justify-content:center
   <p class="eyebrow">Dr. John Gorup · BioBase Registry</p>
   <h1>Every file, by <b>team</b></h1>
   <p class="sub">For Indiana Spine Group marketing, research and clinic staff. Find your team, then open your files.</p>
+  <p><a class="vbtn" href="../media/ha-peek-study-video.mp4"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Watch the study video<span>3 min 55 sec, no sound</span></a></p>
   <p class="notp"><b>Not for patients.</b> Patients use the <a href="#patient-site">Patient Website</a>.</p>
 </div></header>
 <main id="main" class="pad">
