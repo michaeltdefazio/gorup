@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="format-detection" content="telephone=no">
+<title>Staff Site · Dr. Gorup BioBase Registry · Indiana Spine Group</title>
+<meta name="description" content="Every BioBase Registry file for Indiana Spine Group staff, sorted by who uses it.">
+<meta name="theme-color" content="#F6F3EA">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<style>
+/* Staff site: plain on purpose. A tan page, dark text, one table-like list. It must not look like the patient site or the designed files. */
+@font-face { font-family:'Noto Sans'; font-weight:400; font-display:swap; src:url(../assets/fonts/noto-sans-400.woff2) format('woff2'); }
+@font-face { font-family:'Noto Sans'; font-weight:600; font-display:swap; src:url(../assets/fonts/noto-sans-600.woff2) format('woff2'); }
+@font-face { font-family:'Noto Sans'; font-weight:700; font-display:swap; src:url(../assets/fonts/noto-sans-700.woff2) format('woff2'); }
+:root { --page:#F6F3EA; --card:#FFFFFF; --ink:#1B2A33; --muted:#55636B; --line:#D9D3C3; --accent:#0B5A63; --tag:#FFE9A8; color-scheme:light; }
+* { box-sizing:border-box; }
+html { -webkit-text-size-adjust:100%; scroll-behavior:smooth; scroll-padding-top:16px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior:auto; } }
+body { margin:0; background:var(--page); color:var(--ink); font:400 1.0625rem/1.5 'Noto Sans','Segoe UI',Arial,sans-serif; overflow-wrap:break-word; }
+.wrap { max-width:960px; margin:0 auto; padding:0 max(18px, env(safe-area-inset-left)) 48px max(18px, env(safe-area-inset-right)); }
+a { color:var(--accent); }
+a:focus-visible { outline:3px solid var(--accent); outline-offset:3px; }
+.skip { position:absolute; left:-999px; top:8px; background:#fff; padding:10px 14px; border-radius:6px; } .skip:focus { left:8px; }
+header { padding:26px 0 22px; border-bottom:2px solid var(--ink); }
+.tag { display:inline-block; margin:0 0 12px; padding:5px 12px; background:var(--tag); border:1.5px solid var(--ink); border-radius:4px; font-weight:700; font-size:.9375rem; letter-spacing:.06em; }
+h1 { margin:0; font-size:clamp(1.75rem, 5.2vw, 2.5rem); line-height:1.15; font-weight:700; }
+.sub { margin:10px 0 0; font-size:1.125rem; color:var(--muted); max-width:44em; }
+.which { margin:22px 0 0; padding:14px 16px; background:var(--card); border:1.5px solid var(--line); border-left:6px solid var(--accent); border-radius:6px; }
+.which b { font-weight:700; }
+h2 { margin:0; font-size:1.5rem; line-height:1.2; font-weight:700; }
+.steps { margin:30px 0 0; }
+.steps ol { list-style:none; margin:14px 0 0; padding:0; border:1.5px solid var(--line); border-radius:6px; background:var(--card); }
+.steps li { display:grid; grid-template-columns:92px 1fr; gap:6px 16px; align-items:baseline; padding:15px 16px; border-top:1.5px solid var(--line); }
+.steps li:first-child { border-top:0; }
+.steps .s { font-weight:700; letter-spacing:.04em; color:var(--accent); white-space:nowrap; }
+.steps b { font-weight:700; }
+.jump { display:flex; flex-wrap:wrap; gap:10px; margin:18px 0 0; }
+.jump a { display:inline-flex; align-items:center; min-height:44px; padding:0 14px; background:var(--card); border:1.5px solid var(--ink); border-radius:6px; color:var(--ink); font-weight:600; text-decoration:none; }
+section { margin:40px 0 0; }
+.for { margin:0 0 2px; font-weight:700; font-size:.9375rem; letter-spacing:.1em; text-transform:uppercase; color:var(--accent); }
+.note { margin:6px 0 0; color:var(--muted); }
+.files { list-style:none; margin:14px 0 0; padding:0; border:1.5px solid var(--line); border-radius:6px; background:var(--card); }
+.file { display:grid; grid-template-columns:96px 1fr auto; gap:16px; align-items:center; padding:14px 16px; border-top:1.5px solid var(--line); }
+.file:first-child { border-top:0; }
+.thumb { display:block; width:96px; height:76px; border:1px solid var(--line); border-radius:4px; overflow:hidden; background:#EFEBDD; }
+.thumb img { display:block; width:100%; height:100%; object-fit:cover; object-position:top; }
+.nothumb { display:flex; width:100%; height:100%; align-items:center; justify-content:center; font-weight:700; color:var(--muted); }
+.txt { display:flex; flex-direction:column; gap:2px; min-width:0; }
+.fn { font-size:1.1875rem; font-weight:700; line-height:1.25; }
+.fd { color:var(--ink); }
+.fm { color:var(--muted); font-size:.9375rem; }
+.open { display:inline-flex; align-items:center; justify-content:center; min-height:48px; min-width:122px; padding:0 18px; background:var(--ink); color:#fff; border-radius:6px; font-weight:700; text-decoration:none; white-space:nowrap; }
+.ps { margin:44px 0 0; padding:22px; background:var(--card); border:2px solid var(--ink); border-radius:6px; }
+.ps .in { display:grid; grid-template-columns:1fr 176px; gap:24px; align-items:center; margin-top:8px; }
+.ps ul { margin:10px 0 0; padding-left:1.15em; } .ps li { margin:3px 0; }
+.ps .url { display:inline-block; margin:14px 0 0; font-size:1.1875rem; font-weight:700; }
+.ps .qr { text-align:center; font-weight:700; font-size:.9375rem; } .ps .qr img { display:block; width:176px; height:176px; margin:0 auto 6px; }
+.status ul { list-style:none; margin:12px 0 0; padding:0; } .status li { padding:10px 0; border-top:1.5px solid var(--line); } .status li:first-child { border-top:0; padding-top:0; }
+footer { margin:44px 0 0; padding:20px 0 0; border-top:2px solid var(--ink); }
+footer p { margin:4px 0; }
+@media (max-width:640px) {
+  .steps li { grid-template-columns:1fr; }
+  .file { grid-template-columns:76px 1fr; gap:12px 14px; }
+  .thumb { width:76px; height:62px; }
+  .open { grid-column:1 / -1; width:100%; }
+  .ps .in { grid-template-columns:1fr; }
+  .jump a { flex:1 1 45%; justify-content:center; text-align:center; }
+}
+@media print { .jump, .skip { display:none; } body { background:#fff; } .open { border:1.5px solid #000; background:#fff; color:#000; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the files</a>
+<div class="wrap">
+<header>
+  <p class="tag">STAFF SITE</p>
+  <h1>Dr. Gorup’s BioBase Registry files</h1>
+  <p class="sub">For Indiana Spine Group marketing, research and clinic staff. Every file is here, sorted by who uses it.</p>
+  <p class="which"><b>Not for patients.</b> Patients use a different site, the <a href="#patient-site">Patient Website</a>.</p>
+</header>
+<main id="main">
+<div class="steps" role="region" aria-labelledby="how">
+  <h2 id="how">How to use this site</h2>
+  <ol>
+    <li><span class="s">STEP 1</span><span><b>Find your team.</b> Each section below is labeled with who it is for.</span></li>
+    <li><span class="s">STEP 2</span><span><b>Open your files.</b> Every file is a PDF you can save, send or print.</span></li>
+    <li><span class="s">STEP 3</span><span><b>Send patients to the Patient Website,</b> not to this site. The link and QR code are at the bottom.</span></li>
+  </ol>
+  <nav class="jump" aria-label="Jump to a section"><a href="#marketing">Marketing team</a><a href="#research">Research team</a><a href="#staff">Dr. Gorup’s staff</a><a href="#clinic">Front desk and waiting room</a><a href="#handouts">Patient handouts</a><a href="#tools">Patient tools</a><a href="#patient-site">Patient Website</a></nav>
+</div>
+<section id="marketing" aria-labelledby="h-marketing"><p class="for">For</p><h2 id="h-marketing">Marketing team</h2><p class="note">What to say about the results, and how to say it.</p><ul class="files"><li class="file"><span class="thumb"><span class="nothumb">PDF</span></span><span class="txt"><b class="fn">Marketing Team Kit</b><span class="fd">What can be said about the results, the look, and a 30-day plan.</span><span class="fm">8 pages</span></span><a class="open" href="../guides/marketing-team-kit.pdf" aria-label="Open Marketing Team Kit, PDF">Open PDF</a></li></ul></section><section id="research" aria-labelledby="h-research"><p class="for">For</p><h2 id="h-research">Research team</h2><p class="note">The numbers and the background.</p><ul class="files"><li class="file"><span class="thumb"><img src="../guides/research-team-guide-sm.jpg" alt="" loading="lazy"></span><span class="txt"><b class="fn">Research Team Guide</b><span class="fd">Counts, results to date, and background on BioBase and HA-PEEK.</span><span class="fm">15 pages</span></span><a class="open" href="../guides/research-team-guide.pdf" aria-label="Open Research Team Guide, PDF">Open PDF</a></li></ul></section><section id="staff" aria-labelledby="h-staff"><p class="for">For</p><h2 id="h-staff">Dr. Gorup’s staff</h2><p class="note">For Dr. Gorup, Hayley, the APPs and the Lafayette team.</p><ul class="files"><li class="file"><span class="thumb"><img src="../guides/staff-resource-guide-sm.jpg" alt="" loading="lazy"></span><span class="txt"><b class="fn">Staff Resource Guide</b><span class="fd">How staff share the study with patients.</span><span class="fm">1 page</span></span><a class="open" href="../guides/staff-resource-guide.pdf" aria-label="Open Staff Resource Guide, PDF">Open PDF</a></li><li class="file"><span class="thumb"><img src="../guides/recognition-packet-sm.jpg" alt="" loading="lazy"></span><span class="txt"><b class="fn">Recognition Packet</b><span class="fd">The full registry review for Dr. Gorup and Hayley.</span><span class="fm">14 pages</span></span><a class="open" href="../guides/recognition-packet.pdf" aria-label="Open Recognition Packet, PDF">Open PDF</a></li></ul></section><section id="clinic" aria-labelledby="h-clinic"><p class="for">For</p><h2 id="h-clinic">Front desk and waiting room</h2><p class="note">Print these and set them out. Both send patients to the Patient Website.</p><ul class="files"><li class="file"><span class="thumb"><img src="../guides/library-sign-sm.jpg" alt="" loading="lazy"></span><span class="txt"><b class="fn">Library Sign</b><span class="fd">A counter sign with a QR code.</span><span class="fm">1 page · print on glossy</span></span><a class="open" href="../guides/library-sign.pdf" aria-label="Open Library Sign, PDF">Open PDF</a></li><li class="file"><span class="thumb"><img src="../guides/library-cards-sm.jpg" alt="" loading="lazy"></span><span class="txt"><b class="fn">Library Cards</b><span class="fd">Cut-out cards with a QR code to hand to patients.</span><span class="fm">8 cards per page · print on card stock</span></span><a class="open" href="../guides/library-cards.pdf" aria-label="Open Library Cards, PDF">Open PDF</a></li></ul></section><section id="handouts" aria-labelledby="h-handouts"><p class="for">For</p><h2 id="h-handouts">Patient handouts</h2><p class="note">Hand these to patients at the visit.</p><ul class="files"><li class="file"><span class="thumb"><img src="../guides/neck-cover-sm.jpg" alt="" loading="lazy"></span><span class="txt"><b class="fn">Neck Brochure</b><span class="fd">The neck procedure and Dr. Gorup’s results.</span><span class="fm">2-sided · 1 sheet</span></span><a class="open" href="../guides/neck-guide.pdf" aria-label="Open Neck Brochure, PDF">Open PDF</a></li><li class="file"><span class="thumb"><img src="../guides/lower-back-cover-sm.jpg" alt="" loading="lazy"></span><span class="txt"><b class="fn">Lower Back Brochure</b><span class="fd">The lower back procedure and Dr. Gorup’s results.</span><span class="fm">2-sided · 1 sheet</span></span><a class="open" href="../guides/lower-back-guide.pdf" aria-label="Open Lower Back Brochure, PDF">Open PDF</a></li><li class="file"><span class="thumb"><img src="../guides/ha-peek-patient-guide-sm.jpg" alt="" loading="lazy"></span><span class="txt"><b class="fn">HA-PEEK Patient Guide</b><span class="fd">The implant, the study and the 12-month results.</span><span class="fm">14 slides</span></span><a class="open" href="../guides/ha-peek-patient-guide.pdf" aria-label="Open HA-PEEK Patient Guide, PDF">Open PDF</a></li></ul></section><section id="tools" aria-labelledby="h-tools"><p class="for">For</p><h2 id="h-tools">Patient tools</h2><p class="note">Fill-in sheets for before and after surgery.</p><ul class="files"><li class="file"><span class="thumb"><img src="../guides/visit-worksheet-neck-sm.jpg" alt="" loading="lazy"></span><span class="txt"><b class="fn">Visit Worksheet, Neck</b><span class="fd">Questions to bring to the visit.</span><span class="fm">2-sided · 1 sheet</span></span><a class="open" href="../guides/visit-worksheet-neck.pdf" aria-label="Open Visit Worksheet, Neck, PDF">Open PDF</a></li><li class="file"><span class="thumb"><img src="../guides/visit-worksheet-lower-back-sm.jpg" alt="" loading="lazy"></span><span class="txt"><b class="fn">Visit Worksheet, Lower Back</b><span class="fd">Questions to bring to the visit.</span><span class="fm">2-sided · 1 sheet</span></span><a class="open" href="../guides/visit-worksheet-lower-back.pdf" aria-label="Open Visit Worksheet, Lower Back, PDF">Open PDF</a></li><li class="file"><span class="thumb"><img src="../guides/recovery-planner-neck-sm.jpg" alt="" loading="lazy"></span><span class="txt"><b class="fn">Recovery Planner, Neck</b><span class="fd">A week-by-week plan after surgery.</span><span class="fm">2-sided · 1 sheet</span></span><a class="open" href="../guides/recovery-planner-neck.pdf" aria-label="Open Recovery Planner, Neck, PDF">Open PDF</a></li><li class="file"><span class="thumb"><img src="../guides/recovery-planner-lower-back-sm.jpg" alt="" loading="lazy"></span><span class="txt"><b class="fn">Recovery Planner, Lower Back</b><span class="fd">A week-by-week plan after surgery.</span><span class="fm">2-sided · 1 sheet</span></span><a class="open" href="../guides/recovery-planner-lower-back.pdf" aria-label="Open Recovery Planner, Lower Back, PDF">Open PDF</a></li><li class="file"><span class="thumb"><img src="../guides/medication-list-sm.jpg" alt="" loading="lazy"></span><span class="txt"><b class="fn">Medication List</b><span class="fd">One place to list every medicine.</span><span class="fm">1 page</span></span><a class="open" href="../guides/medication-list.pdf" aria-label="Open Medication List, PDF">Open PDF</a></li></ul></section>
+<section class="ps" id="patient-site" aria-labelledby="h-ps">
+  <p class="for">For patients</p>
+  <h2 id="h-ps">Patient Website</h2>
+  <div class="in">
+    <div>
+      <p class="note" style="color:var(--ink)">This is the one link to share with patients and to post on the ISG website.</p>
+      <ul>
+        <li>Neck and lower back guides</li>
+        <li>Study results and the study video</li>
+        <li>Recovery planners and a pre-visit form</li>
+        <li>Links to Dr. Gorup’s profile and Indiana Spine Group</li>
+      </ul>
+      <a class="url" href="https://michaeltdefazio.github.io/gorup/">michaeltdefazio.github.io/gorup</a>
+    </div>
+    <p class="qr"><img src="qr-patient-site.svg" width="176" height="176" alt="QR code for the Patient Website">Scan for the Patient Website</p>
+  </div>
+</section>
+<section class="status" aria-labelledby="h-st">
+  <h2 id="h-st">Registry status</h2>
+  <ul>
+    <li><b>Enrollment</b> closed in October 2026.</li>
+    <li><b>Patient check-ins</b> continue through 2027.</li>
+    <li><b>Final results</b> are expected in Q4 2027.</li>
+  </ul>
+</section>
+</main>
+<footer>
+  <h2>Questions?</h2>
+  <p><b>Mike DeFazio</b>, Principal | Owner, Impact Surgical</p>
+  <p><a href="tel:+13173400342">317-340-0342</a> · <a href="mailto:mike@impact-surgical.com">mike@impact-surgical.com</a></p>
+</footer>
+</div>
+</body>
+</html>
