@@ -42,3 +42,6 @@
 }
 
 @media print { .watch, .vplay { display: none !important; } }
+
+/* Site label: one strip at the very top of every page, so the patient site and the staff site are never confused. */
+.sitebar { margin: 0; padding: 7px 12px; background: var(--mint, #54C9BF); color: #0B273A; font: 800 .8125rem/1.2 'Rubik','Segoe UI',Arial,sans-serif; letter-spacing: .16em; text-transform: uppercase; text-align: center; }
