@@ -45,3 +45,15 @@
 
 /* Site label: one strip at the very top of every page, so the patient site and the staff site are never confused. */
 .sitebar { margin: 0; padding: 7px 12px; background: var(--mint, #54C9BF); color: #0B273A; font: 800 .8125rem/1.2 'Rubik','Segoe UI',Arial,sans-serif; letter-spacing: .16em; text-transform: uppercase; text-align: center; }
+
+/* The study video is the featured piece: a navy block at the top of the home page, and a gold bar under the header of every other page. */
+.watch.feat { margin-top: 0; padding: 20px 18px 18px; border-radius: 20px; background: #0B273A; background-image: radial-gradient(120% 160% at 0% 0%, #124656 0%, #0B273A 62%); color: #fff; box-shadow: 0 10px 26px rgba(11,39,58,.22); }
+.watch.feat .feyebrow { margin: 0 0 6px; font: 800 .8125rem/1.3 'Rubik','Segoe UI',Arial,sans-serif; letter-spacing: .16em; text-transform: uppercase; color: #F2C14E; }
+.watch.feat h2 { color: #fff; font-weight: 500; } .watch.feat h2 b { font-weight: 800; color: #54C9BF; }
+.watch.feat .wsub, .watch.feat .vmeta { color: #D8E8EA; } .watch.feat .vmeta a { color: #fff; font-weight: 700; }
+.watch.feat .vframe { border: 2px solid #F2C14E; }
+.vbar { display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 52px; padding: 8px 16px; background: #F2C14E; color: #0B273A; font: 400 1rem/1.25 'Noto Sans','Segoe UI',Arial,sans-serif; text-decoration: none; }
+.vbar b { font: 800 1.0625rem/1.25 'Rubik','Segoe UI',Arial,sans-serif; }
+.vbar .vt { flex: none; padding: 3px 9px; border-radius: 999px; background: #0B273A; color: #fff; font: 700 .875rem/1.2 'Rubik','Segoe UI',Arial,sans-serif; }
+.topcards .watch.feat { margin: 14px 0; }
+.vbar svg { width: 22px; height: 22px; flex: none; fill: currentColor; }

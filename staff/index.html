@@ -36,7 +36,6 @@ a:focus-visible { outline:3px solid var(--teal); outline-offset:3px; }
 .topbar { position:sticky; top:0; z-index:20; background:var(--navy); border-bottom:1px solid rgba(255,255,255,.12); }
 .topbar .in { display:flex; align-items:center; justify-content:space-between; gap:12px; min-height:56px; padding-block:6px; }
 .brand { color:#fff; font:700 1rem/1.2 var(--head); letter-spacing:.01em; }
- display:inline-flex; align-items:center; min-height:40px; padding:0 16px; border-radius:999px; background:var(--gold); color:var(--navy); font:800 .9375rem/1 var(--head); letter-spacing:.06em; white-space:nowrap; }
 .topbar a.tolink { display:inline-flex; align-items:center; min-height:40px; color:#fff; font:700 .9375rem/1.2 var(--head); }
 .hero { background:var(--navy); background-image:radial-gradient(120% 160% at 0% 0%, var(--navy-2) 0%, var(--navy) 62%); color:#fff; padding-block:26px 30px; }
 .eyebrow { margin:0 0 8px; font:700 .8125rem/1.3 var(--head); letter-spacing:.15em; text-transform:uppercase; color:var(--mint); }
@@ -76,6 +75,8 @@ h2 { margin:0 0 6px; font:700 1.625rem/1.2 var(--head); color:var(--navy); }
 .ps .url { margin-top:10px; font-size:1rem; color:#fff; font-weight:600; text-align:center; overflow-wrap:anywhere; }
 .ps .qr { margin:0 auto; padding:14px; width:208px; border-radius:16px; background:#fff; color:var(--navy); font:700 .9375rem/1.25 var(--head); text-align:center; }
 .ps .qr img { display:block; width:180px; height:180px; margin:0 0 8px; }
+.vid .in { grid-template-columns:1fr; } .vid video { display:block; width:100%; height:auto; aspect-ratio:16 / 9; border-radius:14px; border:2px solid var(--gold); background:#0B273A; } .vid .sec-title { color:var(--gold); }
+@media (min-width:700px) { .vid .in { grid-template-columns:1.35fr 1fr; } }
 .status { border-top:4px solid var(--teal); background:var(--soft); border-radius:0 0 16px 16px; padding:22px 20px; }
 .status ul { list-style:none; margin:8px 0 0; padding:0; } .status li { padding:9px 0; border-top:1px solid var(--line); } .status li:first-child { border-top:0; } .status b { color:var(--navy); }
 footer { padding-block:24px 34px; border-top:1px solid var(--line); }
@@ -94,10 +95,18 @@ footer .btns a { display:inline-flex; align-items:center; justify-content:center
   <p class="eyebrow">Dr. John Gorup · BioBase Registry</p>
   <h1>Every file, by <b>team</b></h1>
   <p class="sub">For Indiana Spine Group marketing, research and clinic staff. Find your team, then open your files.</p>
-  <p><a class="vbtn" href="../media/ha-peek-study-video.mp4"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Watch the study video<span>3 min 55 sec, no sound</span></a></p>
+  <p><a class="vbtn" href="#video"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Watch the study video<span>3 min 55 sec, no sound</span></a></p>
   <p class="notp"><b>Not for patients.</b> Patients use the <a href="#patient-site">Patient Website</a>.</p>
 </div></header>
 <main id="main" class="pad">
+<section class="ps vid" id="video" aria-labelledby="h-vid">
+  <p class="sec-title">Featured video</p>
+  <h2 id="h-vid">Dr. Gorup’s study video</h2>
+  <div class="in">
+    <video controls playsinline preload="none" poster="../media/ha-peek-study-video-poster.jpg" width="1280" height="720" aria-label="Video: Dr. John Gorup’s HA-PEEK study"><source src="../media/ha-peek-study-video.mp4" type="video/mp4">Your browser can’t play this video. <a href="../media/ha-peek-study-video.mp4">Open the video file</a>.</video>
+    <div><p>Seven years of Dr. Gorup’s HA-PEEK study in 3 minutes 55 seconds. It plays without sound.</p><ul><li>Share it by email or on social media</li><li>Run it on a waiting room screen</li><li>Patients can watch it on the Patient Website</li></ul><a class="btn" href="../media/ha-peek-study-video.mp4">Open the video file</a></div>
+  </div>
+</section>
 <section aria-labelledby="how">
   <p class="sec-title">Start here</p>
   <h2 id="how">How to use this site</h2>
